@@ -1,0 +1,11 @@
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    background: #1e3c72;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 20px;
+  }
+}
